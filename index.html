@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light" data-font="md">
+  <head>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' blob:; style-src 'self' 'sha256-kuVH8wjMr8I2Wowas+ed5l85b9n4w1l/9Hn6KSqg+/A='; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self' blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="NutriPen" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>NutriPen · Núcleo individual</title>
+    <style>
+      /* LOGO-NOVO (#97): tela de abertura. Fica dentro de #root, então some sozinha quando o app monta. Sem barra de progresso enfeite: o aviso "Carregando…" só aparece se a abertura demorar de verdade (mais de 1,5 s). */
+      .np-splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:radial-gradient(circle at 50% 38%,#12403f 0,#0b131e 55%);color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-align:center;padding:24px}
+      .np-splash img{width:132px;height:132px;border-radius:30px;box-shadow:0 0 48px rgba(31,200,166,.35)}
+      .np-splash h1{margin:10px 0 0;font-size:42px;font-weight:800;letter-spacing:-.5px}
+      .np-splash h1 span{color:#2fd9b0}
+      .np-splash p{margin:0;color:#9aa7b4;font-size:17px;line-height:1.45}
+      .np-splash .np-wait{position:absolute;bottom:56px;color:#7c8a98;font-size:15px;opacity:0;animation:np-wait 0s 1.5s forwards}
+      @keyframes np-wait{to{opacity:1}}
+    </style>
+    <script type="module" crossorigin src="./assets/index-BgXaRxEQ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B6I4GmoX.css">
+  </head>
+  <body>
+    <div id="root"><div class="np-splash" role="status" aria-label="Abrindo o NutriPen"><img src="./icons/icon-192.png" alt="" /><h1>Nutri<span>Pen</span></h1><p>Com ou sem caneta,<br />sua saúde pra vida toda.</p><span class="np-wait">Carregando…</span></div></div>
+  </body>
+</html>
