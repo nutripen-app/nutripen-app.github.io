@@ -7,8 +7,8 @@
  * 4. a versão anterior desta mesma instalação, para a tela já aberta achar as partes antigas.
  * Nada de registro de saúde, nada de resposta de outro site e nada fora do escopo desta instalação.
  */
-const PRECACHE = ["assets/index-C3l5W2LJ.js","assets/index-Y9f_q9ou.css","assets/inter-latin-400-C38fXH4l.woff2","assets/inter-latin-600-LgqL8muc.woff2","assets/inter-latin-700-Yt3aPRUw.woff2","assets/inter-latin-800-BYj_oED-.woff2","assets/pdf-DnloWjiT.js","assets/pdf.worker.min-TdemV1K0.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","index.html","manifest.webmanifest","privacidade.html"]
-const BUILD_MARK = "76c6a31"
+const PRECACHE = ["assets/index-BbL4jvyu.js","assets/index-Y9f_q9ou.css","assets/inter-latin-400-C38fXH4l.woff2","assets/inter-latin-600-LgqL8muc.woff2","assets/inter-latin-700-Yt3aPRUw.woff2","assets/inter-latin-800-BYj_oED-.woff2","assets/pdf-DnloWjiT.js","assets/pdf.worker.min-TdemV1K0.js","icons/apple-touch-icon.png","icons/icon-192.png","icons/icon-512.png","icons/icon.svg","icons/maskable-512.png","index.html","manifest.webmanifest","privacidade.html"]
+const BUILD_MARK = "896a182"
 
 function hash(value) {
   let h = 5381
